@@ -1,0 +1,4 @@
+Target,colsample_bytree,gamma,learning_rate,max_depth,min_child_weight,n_estimators,reg_alpha,reg_lambda,subsample
+BTE (%),0.85,0.1,0.05,5.0,3.0,1000.0,0.1,5.0,0.7
+NOx (ppm),0.85,0.1,0.05,3.0,3.0,1000.0,0.1,5.0,0.85
+HC (ppm),0.85,0.1,0.05,3.0,3.0,1000.0,0.1,5.0,0.7

@@ -1,0 +1,11 @@
+Target,Dataset,R²,RMSE,MAE,MAPE (%)
+BTE (%),Train,0.9931,0.2429,0.1590,1.48
+BTE (%),Test,0.9714,0.4527,0.3524,3.29
+BSFC (g/kWh),Train,0.9989,9.0036,6.7244,0.84
+BSFC (g/kWh),Test,0.9905,24.1343,18.6988,2.27
+Fuel Consumption (g/sec),Train,0.9356,0.0186,0.0142,5.97
+Fuel Consumption (g/sec),Test,0.9562,0.0157,0.0132,5.67
+NOx (ppm),Train,0.9875,1.0701,0.8137,4985.45
+NOx (ppm),Test,0.9559,2.1836,1.6287,21240.43
+HC (ppm),Train,0.9968,1.6930,1.1913,0.55
+HC (ppm),Test,0.9751,4.0432,3.3789,1.64
